@@ -6,3 +6,10 @@ Situation | What? | How? | Why? | Who?
 3 | Many people do not see tangible benefits in donating their used clothes. | Currently, there are not enough incentives or rewards to encourage consumers to donate instead of throwing clothes away. | If there were programs offering discounts, rewards, or benefits for donations, more people would be willing to donate rather than discard their clothes. | 22-year-old college student, loves fashion and frequently updates her wardrobe. She would be more likely to donate her clothes if she received store credits or discounts from brands she likes.
 4 | The fast fashion industry generates an excess of garments, promoting uncontrolled consumption and waste. | Brands constantly release new collections, encouraging impulse purchases and making clothes disposable more quickly. | If responsible consumption models were promoted, such as reuse, second-hand shopping, or clothing rental, the environmental impact could be reduced. | 40-year-old entrepreneur, runs a small sustainable clothing brand. He struggles to compete with fast fashion companies because most consumers prefer cheap, trendy clothes rather than investing in long-lasting, eco-friendly garments.
 
+--------------------------------
+
+
+Journey Map
+
+
+------------------------------
