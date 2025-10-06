@@ -15,14 +15,13 @@
 ## 1. Brainstorming Process 
 - [**Brain storming continuation**](https://www.canva.com/design/DAGeGgycJDM/0ytBgxMQeWa1nVfVxIiL9Q/view?utm_content=DAGeGgycJDM&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hb44f089b80)
 ### **Process Explanation**  
-We began by conducting a **SWOT analysis** to thoroughly assess the strengths, weaknesses, opportunities, and threats for both projects: the finance app and the sustainable fashion initiative. This helped us to identify key areas that could drive success or pose challenges.  
+Se realiza un análisis DOFA para conocer a fondo las debilidades, oportunidades, fortalezas y A que existen en el manejo actual de novedades de nómina de la empresa. De tal forma, que podemos identificar y categorizar las prioridades que se tienen en el proyecto.
 
-After the SWOT analysis, we moved to a deeper prioritization stage using **four detailed categories**:  
-1. **The Rational Choice** (practical features users would expect),  
-2. **The Most Likely to Delight** (innovative, enjoyable features),  
-3. **The Darling** (key features that align with user goals),  
-4. **The Long Shot** (ambitious ideas with high risk but potential for great reward).  
-These categories allowed us to structure solutions based on both feasibility and potential impact on user satisfaction.
+Estas prioridades se definen en 4 categorías distintas: 
+1. **The Rational Choice** (practical features users would expect), 
+2. **The Most Likely to Delight** (innovative, enjoyable features), tener una función que envíe de forma automática los correos a todos los colaboradores.
+3. **The Darling** (key features that align with user goals), tener un programa que procese un archivo con las horas laboradas y retorne de forma efectiva los cálculos luego de ajustes de novedades de nómina.
+4. **The Long Shot** (ambitious ideas with high risk but potential for great reward). Que el programa tenga la capacidad y posibilidad de ser ajustado dependiendo normativas de diversos países y áreas en la empresa.
 
 ---
 
