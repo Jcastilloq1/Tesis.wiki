@@ -9,6 +9,7 @@ Situation | What? | How? | Why? | Who?
 
 
 Journey Map
+![Whiteboard](https://github.com/user-attachments/assets/a0892c94-cedc-45b9-8588-1a89c62a0bb0)
 
 ![image](https://github.com/user-attachments/assets/7cb87c31-9b82-49d0-9f48-0aff255b54c9)
 
