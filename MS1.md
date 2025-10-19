@@ -10,6 +10,6 @@ Situation | What? | How? | Why? | Who?
 
 Journey Map
 
-<img width="1522" height="718" alt="Captura de pantalla 2025-10-19 a la(s) 3 26 27 p m" src="https://github.com/user-attachments/assets/7cb87c31-9b82-49d0-9f48-0aff255b54c9" />
+![image](https://github.com/user-attachments/assets/7cb87c31-9b82-49d0-9f48-0aff255b54c9)
 
 ------------------------------
