@@ -25,11 +25,6 @@ Estas prioridades se definen en 4 categorías distintas:
 
 ---
 
-### **Ideas List**  
-The ideas generated in the four categories aim to balance practicality, innovation, and user engagement. **The Rational Choice** focuses on essential features like notifications for spending limits, simple budgeting tools, and savings goal boards to help users stay on track. **The Most Likely to Delight** includes gamified challenges and alerts for debt payments to make financial management more engaging and motivating. **The Darling** emphasizes core functionalities like personalized dashboards, expense tracking, and investment tips, aligning closely with users' financial needs. Finally, **The Long Shot** proposes ambitious ideas such as AI-powered financial assistants and robust bank API integrations to deliver highly personalized and automated financial solutions. Together, these ideas create a comprehensive strategy for both usability and long-term innovation.
-
----
-
 ## 2. Problem Description and Decision 
 
 ### **Decision Process Explanation**  
@@ -38,21 +33,20 @@ To select the problem and solution for the semester, we applied **divergence and
 
 ---
 
-#### **Divergence Phase**  
-We started by generating as many ideas as possible related to young adults' financial challenges. During the brainstorming, we considered key pain points such as overspending, lack of savings, and poor financial planning. We identified potential solutions like personalized budgeting apps, financial literacy resources, gamified savings plans, and automated expense tracking through bank integration. 
+#### **Fase de divergencia**  
 
-To ensure creativity, we avoided immediate judgment of ideas, encouraging broad exploration. Insights from interviews and observations were also considered during this phase, such as the importance of notifications for spending limits and frustration with manual expense tracking.
-
----
-
-#### **Convergence Phase**  
-Next, we focused on evaluating and narrowing down the ideas. We categorized the solutions using a **SWOT analysis** to assess each idea’s strengths, weaknesses, opportunities, and threats. We then prioritized ideas based on feasibility, user impact, and alignment with the problem description. Using a structured four-category framework (Rational Choice, Most Likely to Delight, Darling, and Long Shot), we further organized the ideas, explained in the last point.
-
+Se realizó una reunión con el grupo para pensar en la solución que se necesitaba. A partir de el problema inicial se comienzan a dar varias ideas y opciones que pueden ayudar a resolver el problema principal, así mismo, se tienen en cuenta muchas ideas que se podrían generar a gran escala no solo para nuestra área, si no para las demás. 
 
 ---
 
-#### **Final Decision**  
-Based on this process, we selected the idea of a **finance app tailored to young adults and university students**. The app focuses on helping users develop responsible financial habits through automated tracking, budget notifications, and goal-setting features. This idea aligns closely with the identified problem, providing both essential tools and engaging features to address financial instability among young people. By using the convergence-divergence framework, we ensured that the chosen solution is both practical and innovative, maximizing the potential for user impact.
+#### **Fase de convergencia**  
+Luego, continuamos a la siguiente fase donde queremos empezar a darle un poco de forma a todas las ideas dadas en la reunión. Se empieza a pensar en un principio una posible solución a nuestra unidad. Junto con el análisis DOFA generado revisamos con las ideas dadas, de qué forma se puede hallar una solución y cómo gustaría que fuera usada. Así mismo, categorizamos aquellas ideas en el análisis de DOFA, que pueda alimentarlo aún más.
+
+
+---
+
+#### **Decisión final**  
+Finalmente, basados en todos los análisis realizados y los artefactos usados, tomamos la decisión de generar una plataforma web, donde se pueda cargar en un principio el archivo de las horas actualizadas de los colaboradores y que se realice un procesamiento completo con las necesidades dadas por la unidad. Así mismo, se establece en un principio que se va a implementar la metodología SCRUM, de tal forma, que se hagan entregas por pasos, comenzando con un flujo por medio de la herramienta Alteryx, que nos permite un procesamiento rápido de acuerdo a lo necesario y luego de esto se comenzara con una plataforma que nos ayude a tener todo más amigable con el resto de los usuarios.
 
 ---
 
