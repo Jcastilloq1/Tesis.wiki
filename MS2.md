@@ -27,10 +27,6 @@ Estas prioridades se definen en 4 categorías distintas:
 
 ## 2. Problem Description and Decision 
 
-### **Decision Process Explanation**  
-
-To select the problem and solution for the semester, we applied **divergence and convergence strategies** during brainstorming and decision-making phases. This process helped generate a wide range of ideas and then narrow them down to the most impactful solution.
-
 ---
 
 #### **Fase de divergencia**  
@@ -65,12 +61,6 @@ Finalmente, basados en todos los análisis realizados y los artefactos usados, t
 ![image](https://github.com/user-attachments/assets/1d5372b8-42b2-4268-bb5a-8ab699f9494d)
 
 
-- **Empathy map 4**
-<img width="1127" alt="image" src="https://github.com/user-attachments/assets/3303cbf2-8548-445b-b44c-b53c23cabf88" />
-
-
-- **Empathy map 5**
-![image](https://github.com/user-attachments/assets/fea2a92c-d824-43c7-835d-1555b5259184)
 
 ---
 
