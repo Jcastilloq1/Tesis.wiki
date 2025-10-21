@@ -1,12 +1,12 @@
 # 📦 MS3 Report
 
-## 1️⃣  Problem and Solution Description
+## 1️⃣⃣ Descripción del problema y la solución
 
-**Problem Description:**  
-Many young adults and university students, struggle with managing their finances due to a lack of financial education and limited experience with independent money management. This often leads to poor budgeting, overspending, and difficulty saving for both short-term and long-term goals. Without tools to help track expenses and control spending, they face financial instability and increased anxiety, ultimately impacting their ability to meet essential and personal aspirations, such as traveling or building emergency savings.
+**Descripción del problema: **  
+Gran parte de los trabajadores en el área financiera de la compañía que trabajan realizando temas relacionados a novedades de nómina gastan mucho tiempo realizando los ajustes por la falta de herramientas realmente efectivas para realizar las tareas. Esto genera demoras en muchos de los trabajos a realizar mensualmente y una acumulación al final.
 
-**Proposed Solution:**  
-The solution is a user-friendly finance app designed to support young adults in developing responsible financial habits. The app includes automated expense tracking through bank integration, personalized notifications to prevent overspending, and customizable savings goals. It also offers simple budget creation tools and gamified challenges to engage users and help them stay motivated. By providing real-time insights and alerts, the app empowers users to take control of their finances, reduce stress, and achieve both essential and personal financial goals.
+**Solución propuesta:**  
+La solución es una página en web o posible app que permita al usuario cargar un archivo de las horas laboradas por los colaboradores y obtenga ciertos retornos necesarios con los ajustes realizados de novedades de nómina de forma adecuada. Así mismo, esta herramienta va a permitir realizar cambios en los temas legales o normativas empresariales que generan un procesamiento distinto.
 
 ---
 
