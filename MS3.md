@@ -23,7 +23,7 @@ La solución es una página en web o posible app que permita al usuario cargar u
 ![PAS Miguel](https://github.com/user-attachments/assets/9f821e1a-8392-4629-8519-d960d76773e0)
 ![PAS Juan Obando](https://github.com/user-attachments/assets/2534e28e-3cb5-4d81-981d-42a00fb31d56)
 ![image](https://github.com/user-attachments/assets/45e95e9b-d7bf-4e9d-87e5-420ab9572e00)
-![image](https://github.com/user-attachments/assets/bdf5f5ef-e4c2-4c75-9723-5fc8ee4abb98)
+
 
 
 
