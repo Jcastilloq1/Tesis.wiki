@@ -2,7 +2,7 @@
 
 ## 1️⃣   Descripción del problema y la solución
 
-**Descripción del problema: **  
+**Descripción del problema:**  
 Gran parte de los trabajadores en el área financiera de la compañía que trabajan realizando temas relacionados a novedades de nómina gastan mucho tiempo realizando los ajustes por la falta de herramientas realmente efectivas para realizar las tareas. Esto genera demoras en muchos de los trabajos a realizar mensualmente y una acumulación al final.
 
 **Solución propuesta:**  
