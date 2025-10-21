@@ -6,4 +6,4 @@ In Sprint 1, we focused on user research and validation using Design Thinking me
   
 ### 🔗 [**Microsprint 1: User Research & Interviews**](https://github.com/Jcastilloq1/Tesis/wiki/MS1) 
 ### 🔗 [**Microsprint 2: Defining solution**](https://github.com/Jcastilloq1/Tesis/wiki/MS2)  
-### 🔗 [**Microsprint 3: Defining solution**](https://github.com/Jcastilloq1/Tesis/wiki/MS2)
+### 🔗 [**Microsprint 3: Defining solution**](https://github.com/Jcastilloq1/Tesis/wiki/MS3)
