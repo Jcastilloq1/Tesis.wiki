@@ -52,22 +52,38 @@ Finalmente, basados en todos los análisis realizados y los artefactos usados, t
 
 - **Empathy map 1**
 
-Who are we empathizing with?
+*Who are we empathizing with?*
+
 Juan, un colaborador de la compañía que quiere realizar el ajuste de novedades de nómina.
-What do they need to do?
+
+*What do they need to do?*
+
 Realizar el ajuste de novedades de nómina de forma rápida porque tiene acumulación de tareas y por ende necesita disminuir el mayor tiempo posible que le tome hacer las novedades de nómina.
-What do they see?
+
+*What do they see?*
+
 Los programas que se usan hasta el momento en Access para realizar este ajuste por medio de un procesamiento.
+
 Muchas horas laboradas por los colaboradores que le tomara mucho tiempo ajustar.
-What do they say?
+
+*What do they say?*
+
 “Quisiera poder tener una herramienta que realice todo este trabajo de ajuste con un solo click”
+
 “Me voy a tardar mucho haciendo los ajustes, hay muchas horas, festivos y turnos de noche, será más complicado”
-What do they do?
+
+*What do they do?*
+
 Continuamente utiliza la herramienta de Access usada anteriormente para realizar las novedades de nómina, además de esto tiene que cambiar de archivo de Access para diferentes colaboradores.
-What do they hear?
+
+*What do they hear?*
+
 Continuamente escucha la presión del jefe por la demora en la entrega de novedades de nómina.
+
 Además de esto ha escuchado mucho sobre herramientas que le podrían ayudar a automatizar este proceso.
-What do they think and feel?
+
+*What do they think and feel?*
+
 Se frustra mucho al momento de comenzar mensualmente con el tema de novedades de nómina. Así mismo, siente estrés al notar que hay muchas horas que se tienen que ajustar de forma manual.  Quiere tener lo más pronto posible la tarea lista.
 
 
